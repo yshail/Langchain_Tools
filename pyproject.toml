@@ -1,0 +1,10 @@
+[project]
+name = "langchain-models"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.3.11",
+    "langchain-huggingface>=1.2.2",
+]
