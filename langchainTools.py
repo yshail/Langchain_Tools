@@ -37,7 +37,7 @@ model_with_tool = model.bind_tools([convert_currency])
 messages =  []
 
 
-messages.append(HumanMessage('Convert 100 USD to INR.'))
+messages.append(HumanMessage('Convert 10000 USD to INR.'))
 
 result = model_with_tool.invoke(messages)
 
@@ -51,4 +51,4 @@ messages.append(tool_call)
 
 final_result = model_with_tool.invoke(messages)
 
-print(final_result)
+print(final_result.content)
